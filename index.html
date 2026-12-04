@@ -60,6 +60,8 @@
       background: var(--bg);
       color: var(--ink);
       line-height: 1.6;
+      word-break: keep-all;
+      overflow-wrap: break-word;
       padding-bottom: calc(92px + env(safe-area-inset-bottom));
       -webkit-font-smoothing: antialiased;
     }
@@ -336,6 +338,11 @@
     .card p {
       font-size: 13.5px;
       color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .card p + p {
+      margin-top: 7px;
     }
 
     .pill-list {
@@ -571,7 +578,11 @@
           <span class="eyebrow">의정부 블랙박스 · 네비게이션 창고형 할인매장</span>
           <h1>거품 뺀 창고형 가격,<br>꼼꼼한 배선과 AS까지</h1>
           <p class="hero-desc">
-            국산·수입차 전차종 블랙박스, 페달 블랙박스, 보조배터리, 네비게이션 수리 및 후방카메라 교체까지 한 번에 해결하세요. 인터넷 구매품 공임 장착도 환영합니다.
+            국산·수입차 전차종 블랙박스, 페달 블랙박스, 보조배터리,
+            네비게이션 수리 및 후방카메라 교체까지 한 번에 해결하세요.
+          </p>
+          <p class="hero-desc">
+            인터넷 구매품 공임 장착도 환영합니다.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="tel:031-848-0555">☎️ 전화 견적 문의</a>
@@ -600,7 +611,8 @@
             <div class="card-emoji">📹</div>
             <h3>블랙박스 · 페달 블랙박스</h3>
           </div>
-          <p>가성비 2채널부터 QHD 고화질, 전기차·신차 급발진 대비 적외선 페달 블랙박스까지 창고형 특가로 장착해 드립니다.</p>
+          <p>가성비 2채널부터 QHD 고화질 블랙박스,<br>전기차·신차 급발진 대비 적외선 페달 블랙박스까지</p>
+          <p>창고형 특가로 깔끔하게 장착해 드립니다.</p>
           <div class="pill-list">
             <span class="pill">지넷 · 아이나비 · 파인뷰</span>
             <span class="pill">유라이브·만도 A/S</span>
@@ -613,7 +625,8 @@
             <div class="card-emoji">🔋</div>
             <h3>주차 녹화용 보조배터리</h3>
           </div>
-          <p>차량 배터리 방전 걱정 없이 안심하고 주차 녹화할 수 있도록 시트 하단 등 깔끔한 위치에 안전하게 매립합니다.</p>
+          <p>차량 배터리 방전 걱정 없이 안심하고 주차 녹화!</p>
+          <p>시트 하단 등 깔끔한 위치에 안전하게 매립합니다.</p>
           <div class="pill-list">
             <span class="pill">국산·수입차 전차종</span>
             <span class="pill">순정 라인 배선</span>
@@ -625,7 +638,8 @@
             <div class="card-emoji">🗺️</div>
             <h3>네비게이션 · 안드로이드 올인원</h3>
           </div>
-          <p>죽은 네비 복구, 터치 불량·LCD 수리, 순정/사제 네비 업그레이드 및 안드로이드 올인원 장착을 진행합니다.</p>
+          <p>죽은 네비 복구, 터치 불량·LCD 수리부터</p>
+          <p>순정·사제 네비 업그레이드 및 안드로이드 올인원 장착을 진행합니다.</p>
           <div class="pill-list">
             <span class="pill">터치·액정 수리</span>
             <span class="pill">지도 업그레이드</span>
@@ -637,7 +651,8 @@
             <div class="card-emoji">🔧</div>
             <h3>후방카메라 · 인터넷 공임 장착</h3>
           </div>
-          <p>뿌옇거나 안 나오는 후방카메라 당일 교체는 물론, 인터넷이나 선물로 받으신 제품도 공임비만으로 꼼꼼히 달아드립니다.</p>
+          <p>뿌옇거나 안 나오는 후방카메라 당일 교체!</p>
+          <p>인터넷이나 선물 받으신 제품도 공임비만으로 꼼꼼히 달아드립니다.</p>
           <div class="pill-list">
             <span class="pill">흡음 테이프 마감</span>
             <span class="pill">공임 장착 환영</span>
@@ -705,15 +720,15 @@
           </div>
           <div class="faq-item">
             <div class="faq-q">Q. 인터넷에서 산 블랙박스도 장착해 주시나요?</div>
-            <div class="faq-a">네! 인터넷 구매품이나 선물 받으신 제품도 공임비만으로 깔끔하게 장착해 드립니다.</div>
+            <div class="faq-a">네! 인터넷 구매품이나 선물 받으신 제품도<br>공임비만으로 깔끔하게 장착해 드립니다.</div>
           </div>
           <div class="faq-item">
             <div class="faq-q">Q. 작업 시간은 얼마나 걸리나요?</div>
-            <div class="faq-a">블랙박스 단품 교체는 약 30~40분, 후방카메라 교체는 약 40분~1시간 정도 걸립니다.</div>
+            <div class="faq-a">블랙박스 단품 교체는 약 30~40분,<br>후방카메라 교체는 약 40분~1시간 정도 걸립니다.</div>
           </div>
           <div class="faq-item">
             <div class="faq-q">Q. 방문 전 예약이 필요한가요?</div>
-            <div class="faq-a">당일 방문도 가능하지만, 대기 없이 바로 작업하시려면 전화(031-848-0555)로 먼저 시간 확인해 주시면 편합니다.</div>
+            <div class="faq-a">당일 방문도 가능하지만, 대기 없이 바로 작업하시려면<br>전화(031-848-0555)로 먼저 시간 확인해 주시면 편합니다.</div>
           </div>
         </div>
       </div>
