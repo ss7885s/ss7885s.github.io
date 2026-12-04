@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ss7885s.github.io/sitemap.xml

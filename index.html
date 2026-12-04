@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>스마일모터스 · 의정부 블랙박스·네비게이션</title>
+  <meta name="description" content="경기도 의정부시 서부로 747 녹양역 스마일모터스. 블랙박스, 페달 블랙박스, 보조배터리, 네비게이션, 후방카메라 창고형 특가 및 공임 장착 전문. 0507-1318-2216">
+  <meta name="keywords" content="의정부 블랙박스, 스마일모터스, 페달 블랙박스, 네비게이션 수리, 후방카메라 교체, 보조배터리 장착, 공임 장착, 녹양역 블랙박스">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ss7885s.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="스마일모터스">
+  <meta property="og:title" content="스마일모터스 · 의정부 블랙박스·네비게이션 창고형 특가">
+  <meta property="og:description" content="경기도 의정부시 서부로 747 녹양역 스마일모터스. 블랙박스, 페달 블랙박스, 보조배터리, 네비게이션, 후방카메라 창고형 특가 및 공임 장착 전문. 0507-1318-2216">
+  <meta property="og:image" content="https://ss7885s.github.io/ext1.jpg">
+  <meta property="og:url" content="https://ss7885s.github.io/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f0f3f9;
+      --ink: #111827;
+      --muted: #5b6475;
+      --line: #e4e8f0;
+      --navy: #0e2a47;
+      --blue: #1565d8;
+      --yellow: #ffd400;
+      --yellow-soft: #fff8d6;
+      --radius: 16px;
+      --shadow: 0 8px 24px rgba(14, 42, 71, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c121c;
+        --surface: #141d2b;
+        --surface-soft: #1b2738;
+        --ink: #f3f6fb;
+        --muted: #9aa7bd;
+        --line: #263449;
+        --navy: #0a1f36;
+        --blue: #4f94ff;
+        --yellow: #ffd400;
+        --yellow-soft: rgba(255, 212, 0, 0.14);
+        --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: calc(92px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(14, 42, 71, 0.94);
+      backdrop-filter: blur(10px);
+      color: #fff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-badge {
+      background: var(--yellow);
+      color: #111;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .top-call {
+      background: var(--yellow);
+      color: #111;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 20px 0 12px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .hero-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: #0e2a47;
+      overflow: hidden;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-tag {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      background: rgba(14, 42, 71, 0.88);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-body {
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--surface-soft);
+      padding: 5px 10px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+
+    .hero-desc {
+      color: var(--muted);
+      font-size: 14.5px;
+      max-width: 52ch;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14.5px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+      flex: 1 1 160px;
+    }
+
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      flex: 1 1 140px;
+    }
+
+    /* Event Banner */
+    .event-banner {
+      margin: 14px 0 8px;
+      background: var(--yellow-soft);
+      border: 1.5px solid #f0c419;
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .event-icon {
+      font-size: 24px;
+      line-height: 1.1;
+    }
+
+    .event-title {
+      font-weight: 800;
+      font-size: 15.5px;
+      margin-bottom: 3px;
+    }
+
+    .event-sub {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Section */
+    section {
+      padding: 20px 0 6px;
+    }
+
+    .sec-head {
+      margin-bottom: 14px;
+    }
+
+    .sec-head h2 {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .sec-head p {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Services Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(14, 42, 71, 0.04);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .card-emoji {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .card p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--ink);
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .gal-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .gal-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gal-cap {
+      padding: 8px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* Info & Hours */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-label {
+      color: var(--muted);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .info-val {
+      font-weight: 700;
+      text-align: right;
+    }
+
+    /* FAQ */
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+      padding: 12px 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      font-size: 14.5px;
+      margin-bottom: 4px;
+    }
+
+    .faq-a {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Sticky bottom bar on mobile */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      display: flex;
+      gap: 10px;
+    }
+
+    /* Lightbox */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(0, 0, 0, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 12px;
+      object-fit: contain;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      width: 38px;
+      height: 38px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(78px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      background: #111827;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      z-index: 60;
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+
+    @media (min-width: 760px) {
+      body {
+        padding-bottom: 48px;
+      }
+
+      .hero-card {
+        grid-template-columns: 1.15fr 1fr;
+      }
+
+      .hero-media {
+        aspect-ratio: auto;
+        min-height: 320px;
+      }
+
+      .hero-body {
+        padding: 30px 28px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .bottom-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span>스마일모터스</span>
+        <span class="brand-badge">의정부 녹양역</span>
+      </div>
+      <a class="top-call" href="tel:0507-1318-2216">☎️ 0507-1318-2216</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-media">
+          <img src="ext1.jpg" alt="스마일모터스 의정부 매장 외관" />
+          <span class="hero-tag">📍 의정부시 서부로 747 · 백세삼계탕 건물</span>
+        </div>
+        <div class="hero-body">
+          <span class="eyebrow">의정부 블랙박스 · 네비게이션 창고형 할인매장</span>
+          <h1>거품 뺀 창고형 가격,<br>꼼꼼한 배선과 AS까지</h1>
+          <p class="hero-desc">
+            국산·수입차 전차종 블랙박스, 페달 블랙박스, 보조배터리, 네비게이션 수리 및 후방카메라 교체까지 한 번에 해결하세요. 인터넷 구매품 공임 장착도 환영합니다.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="tel:0507-1318-2216">☎️ 전화 견적 문의</a>
+            <a class="btn btn-secondary" href="https://blog.naver.com/ss7885s" target="_blank" rel="noopener">📝 작업 후기 블로그</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-banner">
+        <div class="event-icon">🎁</div>
+        <div>
+          <div class="event-title">블로그·홈페이지 방문 고객 선물 증정 이벤트</div>
+          <div class="event-sub">매장 방문 시 <strong>"블로그 보고 왔어요!"</strong>라고 말씀해 주시면 소정의 사은품을 드립니다. (재고 소진 시까지)</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>주요 시공 안내</h2>
+        <p>차종과 운전 패턴에 맞춰 과잉 추천 없이 꼭 필요한 제품만 안내해 드려요.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-top">
+            <div class="card-emoji">📹</div>
+            <h3>블랙박스 · 페달 블랙박스</h3>
+          </div>
+          <p>가성비 2채널부터 QHD 고화질, 전기차·신차 급발진 대비 적외선 페달 블랙박스까지 창고형 특가로 장착해 드립니다.</p>
+          <div class="pill-list">
+            <span class="pill">지넷 · 아이나비 · 파인뷰</span>
+            <span class="pill">유라이브·만도 A/S</span>
+            <span class="pill">약 30~40분 소요</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-emoji">🔋</div>
+            <h3>주차 녹화용 보조배터리</h3>
+          </div>
+          <p>차량 배터리 방전 걱정 없이 안심하고 주차 녹화할 수 있도록 시트 하단 등 깔끔한 위치에 안전하게 매립합니다.</p>
+          <div class="pill-list">
+            <span class="pill">국산·수입차 전차종</span>
+            <span class="pill">순정 라인 배선</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-emoji">🗺️</div>
+            <h3>네비게이션 · 안드로이드 올인원</h3>
+          </div>
+          <p>죽은 네비 복구, 터치 불량·LCD 수리, 순정/사제 네비 업그레이드 및 안드로이드 올인원 장착을 진행합니다.</p>
+          <div class="pill-list">
+            <span class="pill">터치·액정 수리</span>
+            <span class="pill">지도 업그레이드</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-emoji">🔧</div>
+            <h3>후방카메라 · 인터넷 공임 장착</h3>
+          </div>
+          <p>뿌옇거나 안 나오는 후방카메라 당일 교체는 물론, 인터넷이나 선물로 받으신 제품도 공임비만으로 꼼꼼히 달아드립니다.</p>
+          <div class="pill-list">
+            <span class="pill">흡음 테이프 마감</span>
+            <span class="pill">공임 장착 환영</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>매장 둘러보기</h2>
+        <p>사진을 누르면 크게 보실 수 있어요.</p>
+      </div>
+      <div class="gallery">
+        <div class="gal-item" data-src="ext1.jpg">
+          <img src="ext1.jpg" alt="스마일모터스 외관 전경" />
+          <div class="gal-cap">매장 외관 전경</div>
+        </div>
+        <div class="gal-item" data-src="ext2.jpg">
+          <img src="ext2.jpg" alt="유라이브 만도 블랙박스 AS센터" />
+          <div class="gal-cap">블랙박스·네비 AS센터</div>
+        </div>
+        <div class="gal-item" data-src="int1.jpg">
+          <img src="int1.jpg" alt="매장 내부 전경" />
+          <div class="gal-cap">쾌적한 실내 매장</div>
+        </div>
+        <div class="gal-item" data-src="int2.jpg">
+          <img src="int2.jpg" alt="고객 대기석 및 상담 데스크" />
+          <div class="gal-cap">고객 대기실 · 안내 데스크</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="info-grid">
+        <div class="card">
+          <div class="sec-head" style="margin-bottom: 8px;">
+            <h2>오시는 길 · 영업시간</h2>
+          </div>
+          <div class="info-row">
+            <span class="info-label">매장명</span>
+            <span class="info-val">스마일모터스</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">주소</span>
+            <span class="info-val">경기도 의정부시 서부로 747 1층 101호<br><small style="color:var(--muted);font-weight:500;">(녹양역 백세삼계탕 건물)</small></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">전화 문의</span>
+            <span class="info-val"><a href="tel:0507-1318-2216" style="color:var(--blue);">0507-1318-2216</a></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">영업시간</span>
+            <span class="info-val">평일 09:00 ~ 19:00<br>토요일 09:00 ~ 16:00 <small style="color:var(--muted);">(일요일 휴무)</small></span>
+          </div>
+          <div class="cta-row" style="margin-top: 14px;">
+            <a class="btn btn-primary" href="https://map.naver.com/p/search/경기도%20의정부시%20서부로%20747" target="_blank" rel="noopener">📍 네이버 지도 열기</a>
+            <a class="btn btn-secondary" href="tel:0507-1318-2216">☎️ 전화 걸기</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sec-head" style="margin-bottom: 8px;">
+            <h2>자주 묻는 질문</h2>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">Q. 인터넷에서 산 블랙박스도 장착해 주시나요?</div>
+            <div class="faq-a">네! 인터넷 구매품이나 선물 받으신 제품도 공임비만으로 깔끔하게 장착해 드립니다.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">Q. 작업 시간은 얼마나 걸리나요?</div>
+            <div class="faq-a">블랙박스 단품 교체는 약 30~40분, 후방카메라 교체는 약 40분~1시간 정도 걸립니다.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q">Q. 방문 전 예약이 필요한가요?</div>
+            <div class="faq-a">당일 방문도 가능하지만, 대기 없이 바로 작업하시려면 전화(0507-1318-2216)로 먼저 시간 확인해 주시면 편합니다.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="bottom-bar">
+    <a class="btn btn-primary" href="tel:0507-1318-2216">☎️ 전화 문의</a>
+    <a class="btn btn-secondary" href="https://blog.naver.com/ss7885s" target="_blank" rel="noopener">📝 블로그 보기</a>
+  </div>
+
+  <div class="modal" id="imgModal" role="dialog" aria-modal="true">
+    <button class="modal-close" type="button" id="closeModalBtn" aria-label="닫기">✕</button>
+    <img id="modalImg" src="" alt="확대 사진" />
+  </div>
+
+  <script>
+    const modal = document.getElementById("imgModal");
+    const modalImg = document.getElementById("modalImg");
+    document.querySelectorAll(".gal-item").forEach((item) => {
+      item.addEventListener("click", () => {
+        modalImg.src = item.dataset.src;
+        modal.classList.add("open");
+      });
+    });
+
+    function closeModal() {
+      modal.classList.remove("open");
+      modalImg.src = "";
+    }
+    document.getElementById("closeModalBtn").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+  </script>
+</body>
+</html>
